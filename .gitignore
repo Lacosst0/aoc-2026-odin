@@ -1,0 +1,7 @@
+# Personal puzzle inputs.
+inputs
+
+# Build output and xmake state.
+build
+.xmake
+.zed

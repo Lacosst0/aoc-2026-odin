@@ -1,0 +1,23 @@
+{
+    "$schema": "https://raw.githubusercontent.com/DanielGavin/ols/master/misc/ols.schema.json",
+    "profile": "default",
+    "profiles": [
+        {
+            "checker_path": [
+                "days/1.odin",
+                "days/2.odin",
+                "days/3.odin",
+                "days/4.odin",
+                "days/5.odin",
+                "days/6.odin",
+                "days/7.odin",
+                "days/8.odin",
+                "days/9.odin"
+            ],
+            "exclude_path": [
+                "templates"
+            ],
+            "name": "default"
+        }
+    ]
+}
